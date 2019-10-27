@@ -3,8 +3,8 @@
 *Procyon* is a suite of Java metaprogramming tools focused on code generation and analysis.  It includes the following libraries:
 
   1. Core Framework
-  2. Reflection Framework
-  3. Expressions Framework
+  2. [Reflection Framework](https://github.com/mstrobel/procyon/wiki/Reflection-Framework)
+  3. [Expressions Framework](https://github.com/mstrobel/procyon/wiki/Expressions-Framework)
   4. Compiler Toolset (Experimental)
   5. [Java Decompiler](https://github.com/mstrobel/procyon/wiki/Java-Decompiler) (Experimental)
 
