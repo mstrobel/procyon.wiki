@@ -62,7 +62,7 @@ Decompile a whole jar to a directory.
 
 ### Decompiler API
 
-The command-line decompiler is simply a front-end; the decompiler itself is a framework that can be integrated into other applications and called programmatically.  To learn more, [read this](https://bitbucket.org/mstrobel/procyon/wiki/Decompiler%20API).
+The command-line decompiler is simply a front-end; the decompiler itself is a framework that can be integrated into other applications and called programmatically.  To learn more, [read this](https://github.com/mstrobel/procyon/wiki/Decompiler-API).
 
 ### GUI Front Ends
 
