@@ -22,7 +22,7 @@ The Procyon decompiler handles language enhancements from Java 5 and beyond that
 
 #### Output Comparison
 
-I've posted some simple [input/output comparisons](Decompiler Output Comparison) comparing original source, decompiled output, and JD-GUI output.
+I've posted some simple [https://github.com/mstrobel/procyon/wiki/Decompiler-Output-Comparison](Decompiler Output Comparison) comparing original source, decompiled output, and JD-GUI output.
 
 #### How to Use
 
